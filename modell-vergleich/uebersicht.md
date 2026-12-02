@@ -1,6 +1,6 @@
 # Modell-Uebersicht
 
-**Stand:** 2026-11-25. Preise in **US-Dollar je 1 Million
+**Stand:** 2026-12-02. Preise in **US-Dollar je 1 Million
 Token** fuer Standard-Echtzeitverarbeitung, angegeben als **Input / Output**;
 abweichende Originalwaehrungen sind ausdruecklich mit ihrem Symbol markiert.
 Cache-, Batch-, Flex-, regionale und Langkontext-Aufschlaege sind nicht
@@ -26,7 +26,7 @@ neue Integrationen einplanen.
 | Claude Haiku 4.5 | 1 / 5 | **Vorgaenger** | Nein | Durch Haiku 5.5 abgeloest |
 | Claude Opus 4.6–4.8 / Sonnet 4.6 | 5 / 25 bzw. 3 / 15 | Vorgaenger | Nein | Weiter nutzbar; nicht mehr Hauptgeneration |
 | Claude Opus 4.5 | 5 / 25 | **veraltet/abgekuendigt** | Nein | Seit 23.11.2026 deprecated; Abschaltung der Claude-API-Version am 22.01.2027, Ersatz: Opus 5.5 |
-| Claude Sonnet 4.5 | 3 / 15 | **veraltet/abgekuendigt** | Nein | Seit 30.09.2026 deprecated; Abschaltung der Claude-API-Version am 30.11.2026, Ersatz: Sonnet 5.5 |
+| Claude Sonnet 4.5 | 3 / 15 | **veraltet/retirert** | Nein | Seit 30.11.2026 auf Anthropic-Plattformen abgeschaltet; nur noch bei einzelnen Cloudpartnern, Ersatz: Sonnet 5.5 |
 | Claude Opus 4/4.1, Sonnet 4, Haiku 3.5 | 15 / 75, 3 / 15, 0,80 / 4 | **veraltet/abgekuendigt** | Nein | Bei Anthropic retirert; teils noch ueber Cloudpartner |
 
 ## OpenAI (USA)
@@ -40,7 +40,7 @@ neue Integrationen einplanen.
 | GPT-6.1 Terra | 1 / 5 | Aktuell | Nein | Neue Mittelklasse zwischen Sol und Luna; Langkontext 2 / 7,50, Cache-Input 0,05 / 0,10 |
 | GPT-6 Sol | 2 / 10 | **Vorgaenger** | Nein | Gleicher Grundpreis, aber durch GPT-6.1 Sol abgeloest |
 | GPT-6 Luna | 0,10 / 0,50 | Aktuell | Nein | Neue Niedrigpreisklasse; Langkontext 0,20 / 0,75 |
-| GPT-5.6 Sol / Terra / Luna | 4 / 20; 2 / 12; 0,20 / 1,20 | **Vorgaenger** | Nein | Sol-Aktionspreis bis 30.11.2026; durch GPT-6-Familie ueberholt |
+| GPT-5.6 Sol / Terra / Luna | 5 / 30; 2 / 12; 0,20 / 1,20 | **Vorgaenger** | Nein | Sol-Aktionspreis ist beendet; durch GPT-6-Familie ueberholt |
 | GPT-5.5 / GPT-5.5 Pro | 5 / 30 bzw. 30 / 180 | Vorgaenger | Nein | Weiter teuer; durch 5.6/6 ueberholt |
 | GPT-5.4 / mini | 2,50 / 15; 0,75 / 4,50 | Vorgaenger | Nein | Weiter gelistet, aber durch 5.6 ueberholt |
 | GPT-5.4 nano | 0,20 / 1,25 | **veraltet/abgekuendigt** | Nein | Auf der offiziellen Preisseite als deprecated markiert |
@@ -53,8 +53,8 @@ neue Integrationen einplanen.
 
 | Modell | Preis | Status | Lokal | Einordnung |
 |---|---:|---|---|---|
-| Gemini 4 Carbon | 2 / 10 bis 30.11.2026 | Aktuell | Nein | Neues leistungsstaerkstes Reasoning-Modell mit bis zu 1M Outputtoken; ab 01.12.2026 laut Preisseite 4 / 20 |
-| Gemini 4 Argon | 2 / 10 bis 30.11.2026 | Aktuell | Nein | Schnellere, tokenaermere Gemini-4-Variante unterhalb Carbon; ab 01.12.2026 laut Preisseite 4 / 20 |
+| Gemini 4 Carbon | 4 / 20 | Aktuell | Nein | Leistungsstaerkstes Reasoning-Modell mit bis zu 1M Outputtoken; Einfuehrungspreis ist beendet |
+| Gemini 4 Argon | 4 / 20 | Aktuell | Nein | Schnellere, tokenaermere Gemini-4-Variante unterhalb Carbon; Einfuehrungspreis ist beendet |
 | Gemini 4 Neon | 3 / 15 | Aktuell | Nein | Neue Frontier-Klasse fuer komplexe Softwareentwicklung, Wissensarbeit und Wissenschaft; 1M Kontext und bis zu 1M Outputtoken |
 | Gemini 4 Hydrogen | 1,50 / 7,50 | Aktuell | Nein | Neue schnelle Gemini-4-Klasse fuer Coding und Agenten; 1M Kontext und bis zu 1M Outputtoken |
 | Gemini 3.8 Flash | 0,75 / 3,75 | Aktuell, Aktionspreis bis 31.12.2026 | Nein | Neuester Flash; ab 2027 laut Preisseite 1,50 / 7,50 |
@@ -62,8 +62,8 @@ neue Integrationen einplanen.
 | Gemini 3.1 Pro Preview | 2 / 12 | **Vorgaenger**, Preview | Nein | Als Spitzenmodell durch Gemini 4 Argon abgeloest; ueber 200k Inputtoken: 4 / 18 |
 | Gemini 3.5 Flash-Lite | 0,30 / 2,50 | Aktuell | Nein | Neue guenstige Flash-Lite-Klasse; Batch 0,15 / 1,25 |
 | Gemini 3.1 Flash-Lite | 0,25 / 1,50 | Vorgaenger | Nein | Text/Bild/Video; Audio-Input kostet 0,50; durch 3.5 Flash-Lite abgeloest |
-| Gemini 2.5 Pro | 1,25 / 10 | **veraltet/abgekuendigt** | Nein | Deprecated; ab 01.12.2026 werden API-Aufrufe zu Gemini 3.8 Flash umgeleitet und zu dessen Preis berechnet |
-| Gemini 2.5 Flash | 0,30 / 2,50 | **veraltet/abgekuendigt** | Nein | Deprecated; ab 01.12.2026 Umleitung zu Gemini 3.5 Flash-Lite und Abrechnung zu dessen Preis |
+| Gemini 2.5 Pro | — | **veraltet/umgeleitet** | Nein | Nicht mehr eigenstaendig bepreist; API-Aufrufe werden seit 01.12.2026 zu Gemini 3.8 Flash umgeleitet und zu dessen Preis berechnet |
+| Gemini 2.5 Flash | — | **veraltet/umgeleitet** | Nein | Nicht mehr eigenstaendig bepreist; API-Aufrufe werden seit 01.12.2026 zu Gemini 3.5 Flash-Lite umgeleitet und zu dessen Preis berechnet |
 | Gemini 2.5 Flash-Lite | 0,10 / 0,40 | **Vorgaenger**, guenstig | Nein | Niedriger als die neue 3.5-Klasse, aber nicht mehr aktuelle Generation |
 | Gemma 4 | Selbstbetrieb | Aktuelle offene Familie | Ja | Neue offene Generation; lokal betreibbar, Infrastruktur statt Tokenpreis |
 | Gemma 3 | Selbstbetrieb | **Vorgaenger** | Ja | Durch Gemma 4 als Hauptgeneration abgeloest |
@@ -150,12 +150,13 @@ Chinesische Anbieter werden gleichrangig nach Eignung, Preis, Offenheit und
 Betriebsrisiko beurteilt. Herkunft ersetzt weder technische Pruefung noch
 Datenschutzpruefung.
 
-## Primaerquellen (am 2026-11-25 abgerufen)
+## Primaerquellen (am 2026-12-02 abgerufen)
 
 - [Anthropic: Claude API pricing](https://platform.claude.com/docs/en/about-claude/pricing)
 - [Anthropic: Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations)
 - [OpenAI: API pricing](https://developers.openai.com/api/docs/pricing)
 - [Google: Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing)
+- [Google: Gemini API deprecations](https://ai.google.dev/gemini-api/docs/deprecations)
 - [Moonshot/Kimi: Modellpreise](https://platform.kimi.ai/docs/pricing/chat)
 - [Alibaba Cloud: Model Studio pricing](https://www.alibabacloud.com/help/en/model-studio/model-pricing)
 - [Qwen: offizielle Qwen3-Modellliste](https://github.com/QwenLM/Qwen3)
