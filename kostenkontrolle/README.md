@@ -20,6 +20,25 @@ Transparente Kontrolle darüber,
 - getrennte Abrechnung soll über die jeweilige API im Provider-Dashboard möglich sein
 - vorhandene Shared- oder Host-weite Keys sind als Migrationsziel zu behandeln und nach Agenten zu trennen
 
+### Zielbild OpenRouter (Sarah, 2026-12-03)
+
+OpenRouter soll als gemeinsamer Abrechnungs- und Kontrollpunkt dienen; die
+Modellwahl bleibt pro Agent unabhängig. Jeder Agent erhält daher:
+
+- einen eigenen OpenRouter-Key bzw. ein eindeutig zuordenbares Credential,
+- ein eigenes, nicht automatisch zurückgesetztes Ausgabenlimit,
+- ein ausdrücklich festgelegtes Primary-Modell und nur bewusst erlaubte
+  Fallbacks,
+- eine regelmäßige Prüfung von Ist-Modell, Kosten und Restbudget.
+
+OpenRouter liefert die Kosten- und Nutzungsdaten je Antwort sowie Key-Metadaten
+zu Limit, Verbrauch und Restbudget. Die Provider-Schicht ersetzt nicht die
+OpenClaw-Modellzuordnung: `openrouter/<anbieter>/<modell>` wird weiterhin je
+Agent in dessen Konfiguration festgelegt. Ein Limit soll als harte Schranke
+dienen; bei Überschreitung muss der Agent kontrolliert mit einem dokumentierten
+Fehler ausfallen, statt still auf einen anderen kostenpflichtigen Provider zu
+wechseln.
+
 
 ### Claude ist aktuell für diese Agenten erlaubt
 - `sebastian` = `Bernd`
