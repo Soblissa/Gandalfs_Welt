@@ -1,6 +1,6 @@
 # Kostenkontrolle für Agenten
 
-Stand: 2026-05-09 UTC
+Stand: 2026-12-04 UTC
 
 ## Ziel
 
@@ -38,6 +38,38 @@ Agent in dessen Konfiguration festgelegt. Ein Limit soll als harte Schranke
 dienen; bei Überschreitung muss der Agent kontrolliert mit einem dokumentierten
 Fehler ausfallen, statt still auf einen anderen kostenpflichtigen Provider zu
 wechseln.
+
+## Zukunftsfähiger Modellwechsel
+
+OpenRouter ist als Provider- und Kostenebene zukunftsfähig, weil die API ein
+einheitliches Schema über viele Anbieter legt und die Modellliste per API sowie
+RSS entdeckt werden kann. Es bleibt jedoch ein Vermittler: Verfügbarkeit,
+Preise, Kontextfenster, Tool-Unterstützung und Verhalten eines Modells können
+sich ändern. Deshalb darf `openrouter/auto` nicht ungeprüft das feste
+Produktionsmodell jedes Agenten ersetzen.
+
+Empfohlener Lebenszyklus je Agent:
+
+1. **Festes Produktionsmodell:** ein expliziter Modell-Slug, etwa
+   `openrouter/<anbieter>/<modell>`, mit dokumentierten Fallbacks.
+2. **Kandidatenprüfung:** neue Modelle täglich aus der Models-API/RSS erfassen;
+   nur passende Kandidaten anhand von Kosten, Kontext, Tool-Calling und
+   Datenschutz auswählen.
+3. **Canary:** Kandidat zunächst nur für einen Testagenten oder einen kleinen
+   Anteil der Anfragen aktivieren; Antworten, Fehler, Latenz und Kosten mit dem
+   bisherigen Modell vergleichen.
+4. **Freigabe und Rollback:** nach einem festgelegten Testzeitraum den
+   Modell-Slug umstellen und den vorherigen Slug als sofortigen Rollback
+   dokumentiert behalten.
+5. **Regelmäßige Kontrolle:** Soll-Modell, tatsächlich verwendetes Modell,
+   Kosten und Restbudget je Agent prüfen.
+
+Für wechselnde, allgemeine Aufgaben kann zusätzlich `openrouter/auto` genutzt
+werden. Der Auto Router wählt Modell und Reasoning-Einsatz dynamisch nach
+Aufgabe, erlaubten Modellen, Providerregeln und aktuellem Preis-/Leistungsbild.
+Für Cheko, Turiya und andere Agenten mit stabiler Rolle bleibt ein getesteter
+fester Slug die sicherere Voreinstellung. Der experimentelle Kanal
+`openrouter/auto-beta` gehört ausschließlich in Tests.
 
 
 ### Claude ist aktuell für diese Agenten erlaubt
