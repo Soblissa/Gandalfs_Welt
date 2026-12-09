@@ -1,6 +1,6 @@
 # Modell-Uebersicht
 
-**Stand:** 2026-12-02. Preise in **US-Dollar je 1 Million
+**Stand:** 2026-12-09. Preise in **US-Dollar je 1 Million
 Token** fuer Standard-Echtzeitverarbeitung, angegeben als **Input / Output**;
 abweichende Originalwaehrungen sind ausdruecklich mit ihrem Symbol markiert.
 Cache-, Batch-, Flex-, regionale und Langkontext-Aufschlaege sind nicht
@@ -43,9 +43,9 @@ neue Integrationen einplanen.
 | GPT-5.6 Sol / Terra / Luna | 5 / 30; 2 / 12; 0,20 / 1,20 | **Vorgaenger** | Nein | Sol-Aktionspreis ist beendet; durch GPT-6-Familie ueberholt |
 | GPT-5.5 / GPT-5.5 Pro | 5 / 30 bzw. 30 / 180 | Vorgaenger | Nein | Weiter teuer; durch 5.6/6 ueberholt |
 | GPT-5.4 / mini | 2,50 / 15; 0,75 / 4,50 | Vorgaenger | Nein | Weiter gelistet, aber durch 5.6 ueberholt |
-| GPT-5.4 nano | 0,20 / 1,25 | **veraltet/abgekuendigt** | Nein | Auf der offiziellen Preisseite als deprecated markiert |
-| GPT-5 mini / nano | 0,25 / 2 bzw. 0,05 / 0,40 | **veraltet/abgekuendigt** | Nein | Auf der offiziellen Preisseite als deprecated markiert |
-| o3 | 2 / 8 | **veraltet/abgekuendigt** | Nein | Auf der offiziellen Preisseite als deprecated markiert |
+| GPT-5.4 nano | 0,20 / 1,25 | **Vorgaenger** | Nein | Weiter offiziell bepreist; nicht mehr aktuelle Niedrigpreisklasse |
+| GPT-5 mini / nano | 0,25 / 2 bzw. 0,05 / 0,40 | **Vorgaenger** | Nein | Weiter offiziell bepreist; durch GPT-6 Luna ueberholt |
+| o3 | 2 / 8 | **Vorgaenger** | Nein | Weiter offiziell bepreist; aeltere explizite Reasoning-Reihe |
 | o4-mini | 1,10 / 4,40 | Vorgaenger | Nein | Aeltere explizite Reasoning-Reihe |
 | gpt-oss 120B / 20B | Selbstbetrieb | Aktuell offen | Ja | Open-Weight; Infrastruktur statt Tokenpreis |
 
@@ -100,8 +100,9 @@ abweichend bei 1,50 / 4,50.
 | Qwen3.7-Plus | 0,40 / 1,60 bis 256k Input | Aktuell | Nein | Internationaler Listenpreis; Thinking und Non-Thinking, ueber 256k: 1,20 / 4,80 |
 | Qwen3.6-Plus | 0,50 / 3 bis 256k Input | **Vorgaenger** | Nein | Durch Qwen3.7-Plus abgeloest; ueber 256k: 2 / 6 |
 | Qwen3-Max | 0,359 / 1,434 (bis 32k) | Vorgaenger | Nein | API-Max ist nicht Open-Weight; Preis steigt ab 32k und 128k Kontext |
+| Qwen4-35B-A3B | Selbstbetrieb | Aktuell offen | Ja | Neues Apache-2.0-MoE-Modell; 35B gesamt, 3B je Token aktiv, rund 1M Kontext und Bildverstaendnis |
 | Qwen3-2507 235B-A22B | Selbstbetrieb | Aktuell offen | Ja | Open-Weight-Flaggschiff; 256k, optional bis 1M Kontext |
-| Qwen3-2507 30B-A3B / 4B | Selbstbetrieb | Aktuell offen | Ja | Workstation- bzw. kompakte Klasse |
+| Qwen3-2507 30B-A3B / 4B | Selbstbetrieb | **Vorgaenger** | Ja | Workstation- bzw. kompakte Klasse; 30B-A3B durch Qwen4-35B-A3B ueberholt |
 | Qwen3-2504 | Selbstbetrieb | **Vorgaenger** | Ja | Durch die 2507-Checkpoints ersetzt |
 
 ## DeepSeek (China)
@@ -144,13 +145,13 @@ nicht als Meta-Preis dargestellt.
 | guenstige Massenverarbeitung | Claude Haiku 5.5, GPT-6 Luna, Gemini 2.5 Flash-Lite, DeepSeek V4.1 Flash |
 | Coding | Kimi K3.1 Pro, Claude Sonnet 5.5, GPT-6.2 Sol, Gemini 4 Hydrogen |
 | sehr langer Kontext | Gemini 4 Carbon, Kimi K3.1 Pro, DeepSeek V4; lokal Llama 4 Scout |
-| lokal und kontrollierbar | Qwen3-2507, Llama 4, Gemma 4, gpt-oss |
+| lokal und kontrollierbar | Qwen4-35B-A3B, Qwen3-2507 235B-A22B, Llama 4, Gemma 4, gpt-oss |
 
 Chinesische Anbieter werden gleichrangig nach Eignung, Preis, Offenheit und
 Betriebsrisiko beurteilt. Herkunft ersetzt weder technische Pruefung noch
 Datenschutzpruefung.
 
-## Primaerquellen (am 2026-12-02 abgerufen)
+## Primaerquellen (am 2026-12-09 abgerufen)
 
 - [Anthropic: Claude API pricing](https://platform.claude.com/docs/en/about-claude/pricing)
 - [Anthropic: Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations)
@@ -160,6 +161,7 @@ Datenschutzpruefung.
 - [Moonshot/Kimi: Modellpreise](https://platform.kimi.ai/docs/pricing/chat)
 - [Alibaba Cloud: Model Studio pricing](https://www.alibabacloud.com/help/en/model-studio/model-pricing)
 - [Qwen: offizielle Qwen3-Modellliste](https://github.com/QwenLM/Qwen3)
+- [Qwen: Qwen4-35B-A3B Modellkarte](https://huggingface.co/Qwen/Qwen4-35B-A3B)
 - [DeepSeek: Models & Pricing](https://api-docs.deepseek.com/quick_start/pricing/)
 - [Meta: offizielle Llama-Modelle](https://github.com/meta-llama/llama-models)
 
