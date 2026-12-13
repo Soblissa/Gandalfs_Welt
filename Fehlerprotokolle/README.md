@@ -27,6 +27,7 @@ Zentrale Ablage fuer dokumentierte Stoerungen an Sarahs und dtos Infrastruktur.
 ## Index
 
 | Datum | System | Titel | Datei |
+| 2026-12-13 | Cheko (S1) | Semantische Suche wird fälschlich als deaktiviert gemeldet; Live-Index vollständig und aktiv | [2026-12-13-cheko-semantische-suche-falsch-als-deaktiviert-gemeldet.md](2026-12-13-cheko-semantische-suche-falsch-als-deaktiviert-gemeldet.md) |
 |---|---|---|---|
 | 2026-12-03 | Cheko (S1) | Telegram-Bot reagiert laut Sarah nicht; Live-Prüfung durch fehlenden SSH-Zugang blockiert | [2026-12-03-cheko-keine-telegram-antwort.md](2026-12-03-cheko-keine-telegram-antwort.md) |
 | 2026-11-18 | S1 / Chantall und user2 | OpenAI-Embeddings wegen fehlendem Guthaben bzw. ungültigem Schlüssel ausgefallen; auf lokales Ollama/`nomic-embed-text` umgestellt | [2026-11-18-s1-embedding-openai-ausgefallen.md](2026-11-18-s1-embedding-openai-ausgefallen.md) |
