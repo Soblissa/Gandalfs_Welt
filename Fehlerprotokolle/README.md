@@ -27,6 +27,7 @@ Zentrale Ablage fuer dokumentierte Stoerungen an Sarahs und dtos Infrastruktur.
 ## Index
 
 | Datum | System | Titel | Datei |
+| 2026-12-14 | Turiya (S3) | JSON-Konfiguration durch Escaping-Fehler kurzzeitig ungültig; aus Sicherung wiederhergestellt und Telegram-ID freigeschaltet | [2026-12-14-s3-turiya-config-escapefehlers.md](2026-12-14-s3-turiya-config-escapefehlers.md) |
 | 2026-12-13 | Cheko (S1) | Semantische Suche wird fälschlich als deaktiviert gemeldet; Live-Index vollständig und aktiv | [2026-12-13-cheko-semantische-suche-falsch-als-deaktiviert-gemeldet.md](2026-12-13-cheko-semantische-suche-falsch-als-deaktiviert-gemeldet.md) |
 |---|---|---|---|
 | 2026-12-03 | Cheko (S1) | Telegram-Bot reagiert laut Sarah nicht; Live-Prüfung durch fehlenden SSH-Zugang blockiert | [2026-12-03-cheko-keine-telegram-antwort.md](2026-12-03-cheko-keine-telegram-antwort.md) |
