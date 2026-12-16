@@ -1,6 +1,6 @@
 # Modell-Uebersicht
 
-**Stand:** 2026-12-09. Preise in **US-Dollar je 1 Million
+**Stand:** 2026-12-16. Preise in **US-Dollar je 1 Million
 Token** fuer Standard-Echtzeitverarbeitung, angegeben als **Input / Output**;
 abweichende Originalwaehrungen sind ausdruecklich mit ihrem Symbol markiert.
 Cache-, Batch-, Flex-, regionale und Langkontext-Aufschlaege sind nicht
@@ -33,7 +33,8 @@ neue Integrationen einplanen.
 
 | Modell | Preis | Status | Lokal | Einordnung |
 |---|---:|---|---|---|
-| GPT-6.2 Astra | 8 / 40 | Aktuell | Nein | Neues Spitzenmodell; Langkontext 16 / 60, Cache-Input 0,40 / 0,80 |
+| GPT-6.3 Astra | 8 / 40 | Aktuell | Nein | Neues Spitzenmodell; Langkontext 16 / 60, Cache-Input 0,40 / 0,80 |
+| GPT-6.2 Astra | 8 / 40 | **Vorgaenger** | Nein | Durch GPT-6.3 Astra zum gleichen Grundpreis abgeloest; Langkontext 16 / 60 |
 | GPT-6.2 Sol | 2 / 10 | Aktuell | Nein | Neuer Standard; Langkontext 4 / 15, Cache-Input 0,10 / 0,20 |
 | GPT-6 Astra | 10 / 50 | **Vorgaenger** | Nein | Durch GPT-6.2 Astra guenstiger abgeloest; Langkontext 20 / 75 |
 | GPT-6.1 Sol | 2 / 10 | **Vorgaenger** | Nein | Durch GPT-6.2 Sol zum gleichen Grundpreis abgeloest |
@@ -54,7 +55,7 @@ neue Integrationen einplanen.
 | Modell | Preis | Status | Lokal | Einordnung |
 |---|---:|---|---|---|
 | Gemini 4 Carbon | 4 / 20 | Aktuell | Nein | Leistungsstaerkstes Reasoning-Modell mit bis zu 1M Outputtoken; Einfuehrungspreis ist beendet |
-| Gemini 4 Argon | 4 / 20 | Aktuell | Nein | Schnellere, tokenaermere Gemini-4-Variante unterhalb Carbon; Einfuehrungspreis ist beendet |
+| Gemini 4 Argon | 4 / 20 | **veraltet/umgeleitet** | Nein | Deprecated; Aufrufe werden seit 15.12.2026 automatisch zu Gemini 4 Carbon und dessen Preis umgeleitet |
 | Gemini 4 Neon | 3 / 15 | Aktuell | Nein | Neue Frontier-Klasse fuer komplexe Softwareentwicklung, Wissensarbeit und Wissenschaft; 1M Kontext und bis zu 1M Outputtoken |
 | Gemini 4 Hydrogen | 1,50 / 7,50 | Aktuell | Nein | Neue schnelle Gemini-4-Klasse fuer Coding und Agenten; 1M Kontext und bis zu 1M Outputtoken |
 | Gemini 3.8 Flash | 0,75 / 3,75 | Aktuell, Aktionspreis bis 31.12.2026 | Nein | Neuester Flash; ab 2027 laut Preisseite 1,50 / 7,50 |
@@ -141,7 +142,7 @@ nicht als Meta-Preis dargestellt.
 | Bedarf | Erste Wahl aus dieser Preispruefung |
 |---|---|
 | ausgewogener geschlossener Standardagent | Claude Sonnet 5.5, GPT-6.2 Sol; preisbewusst GPT-6.1 Terra |
-| schwierigste Aufgaben, Preis zweitrangig | Gemini 4 Carbon/Neon, GPT-6.2 Astra, Claude Opus 5.5 |
+| schwierigste Aufgaben, Preis zweitrangig | Gemini 4 Carbon/Neon, GPT-6.3 Astra, Claude Opus 5.5 |
 | guenstige Massenverarbeitung | Claude Haiku 5.5, GPT-6 Luna, Gemini 2.5 Flash-Lite, DeepSeek V4.1 Flash |
 | Coding | Kimi K3.1 Pro, Claude Sonnet 5.5, GPT-6.2 Sol, Gemini 4 Hydrogen |
 | sehr langer Kontext | Gemini 4 Carbon, Kimi K3.1 Pro, DeepSeek V4; lokal Llama 4 Scout |
@@ -151,7 +152,7 @@ Chinesische Anbieter werden gleichrangig nach Eignung, Preis, Offenheit und
 Betriebsrisiko beurteilt. Herkunft ersetzt weder technische Pruefung noch
 Datenschutzpruefung.
 
-## Primaerquellen (am 2026-12-09 abgerufen)
+## Primaerquellen (am 2026-12-16 abgerufen)
 
 - [Anthropic: Claude API pricing](https://platform.claude.com/docs/en/about-claude/pricing)
 - [Anthropic: Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations)
