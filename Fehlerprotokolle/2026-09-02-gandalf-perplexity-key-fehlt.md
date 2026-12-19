@@ -32,3 +32,10 @@ bei Ausfall unmittelbar auf direkte Primaerquellen ausweichen.
 
 - Perplexity-Key im Gateway-Environment kontrollieren und die
   `web_search`-Funktion nach einem geregelten Gateway-Neustart erneut testen.
+
+## Wiederholung am 19.12.2026, 06:02 UTC
+
+Beim Wochenbericht brach `web_search` erneut mit
+`missing_perplexity_api_key` ab. Es erfolgte keine Konfigurationsänderung;
+die KI-Lage wurde unmittelbar über offizielle Primärquellen geprüft. Der
+offene Punkt besteht fort.
