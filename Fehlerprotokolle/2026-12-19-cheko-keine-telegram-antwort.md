@@ -61,3 +61,7 @@ Keine, da keine Dateien verändert wurden.
 - Dienstjournal der letzten 30 Minuten mit privilegiertem Zugang auswerten.
 - Neustart mit privilegiertem S1-Zugang durchführen und danach eine
   Testnachricht senden.
+- Der Versuch, den Wartungszugang `torsten@147.93.120.51` beziehungsweise über
+  S1s Tailnet-Adresse zu verwenden, wurde am 2026-12-19 um 14:42 UTC mit
+  `Permission denied (publickey,password)` abgewiesen. Es wurde kein Passwort
+  geraten oder gespeichert.
