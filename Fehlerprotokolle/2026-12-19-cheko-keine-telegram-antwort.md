@@ -28,8 +28,21 @@ Fehler beim Modell-/Tool-Aufruf.
 
 ## Fix
 
-Kein Eingriff und kein Neustart vorgenommen, weil der Dienst stabil läuft und
-ein Neustart ohne konkrete Fehlerzeile die Ursache nicht klären würde.
+Ein kontrollierter Neustart wurde am 2026-12-19 um 14:38 UTC versucht:
+
+```text
+sudo -n systemctl restart openclaw-gateway@cheko
+sudo: a password is required
+```
+
+Der Read-only-Zugang `gandalf-ro` besitzt dafür keine Berechtigung. Der Dienst
+blieb unverändert aktiv, mit derselben PID und HTTP 200 auf Port 19840.
+
+Mit einem privilegierten Zugang ist der nächste kleinste Eingriff:
+
+```bash
+sudo systemctl restart openclaw-gateway@cheko
+```
 
 ## Backups
 
@@ -46,3 +59,5 @@ Keine, da keine Dateien verändert wurden.
 
 - Telegram-Updates und ausgehende Zustellung für Cheko prüfen.
 - Dienstjournal der letzten 30 Minuten mit privilegiertem Zugang auswerten.
+- Neustart mit privilegiertem S1-Zugang durchführen und danach eine
+  Testnachricht senden.
